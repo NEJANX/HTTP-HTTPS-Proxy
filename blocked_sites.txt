@@ -1,0 +1,33 @@
+# Add sites to block, one per line
+# Use * for wildcards (e.g., *.gambling.com)
+# Lines starting with # are comments
+
+# Social Media
+facebook.com
+www.facebook.com
+instagram.com
+www.instagram.com
+tiktok.com
+www.tiktok.com
+
+# Gambling sites
+*.gambling.com
+*.casino.com
+*.poker.com
+
+# Adult content
+*.adult.com
+*.xxx.com
+
+# Malware/Phishing (examples)
+badsite.com
+malware.example.com
+phishing.example.com
+
+# Gaming sites (uncomment if needed)
+# steam.com
+# *.gaming.com
+
+# Streaming (uncomment if needed)  
+# netflix.com
+# youtube.com
